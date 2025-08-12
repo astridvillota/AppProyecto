@@ -1,0 +1,4 @@
+const User = require('../models/User');
+exports.listUsers = async (req, res) => { try { const users = await User.find().select('-contrasena'); res.json(users); } catch (err) { res.status(500).json({ message: 'Error del servidor' }); } };
+exports.updateUser = async (req, res) => { try { const id = req.params.id; const update = req.body; await User.findByIdAndUpdate(id, update); res.json({ message: 'Usuario actualizado' }); } catch (err) { res.status(500).json({ message: 'Error del servidor' }); } };
+exports.deleteUser = async (req, res) => { try { const id = req.params.id; await User.findByIdAndDelete(id); res.json({ message: 'Usuario eliminado' }); } catch (err) { res.status(500).json({ message: 'Error del servidor' }); } };

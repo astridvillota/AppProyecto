@@ -1,0 +1,1 @@
+Checklist completado: servicios, API REST, validaciones, versionamiento

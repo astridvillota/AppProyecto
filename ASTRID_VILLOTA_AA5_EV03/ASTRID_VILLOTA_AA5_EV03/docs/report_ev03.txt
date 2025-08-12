@@ -1,0 +1,2 @@
+Reporte de entrega GA7-220501096-AA5-EV03
+Incluye servicios REST, models, controllers, seed y postman collection.
